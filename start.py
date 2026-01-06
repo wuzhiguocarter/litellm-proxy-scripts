@@ -81,7 +81,7 @@ def main():
         "litellm",
         "--config", str(config_file),
         "--port", port,
-        "--detailed_debug"
+        # "--detailed_debug"
     ]
 
     print(f"执行命令: {' '.join(cmd)}\n")

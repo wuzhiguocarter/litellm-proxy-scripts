@@ -1,0 +1,16 @@
+# LiteLLM Proxy 依赖
+litellm[proxy]>=1.80.11
+
+# Langfuse 追踪（可选但推荐）
+langfuse>=3.11.2
+
+# 可选：数据库支持
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# pymysql>=1.0.0          # MySQL
+
+# 可选：Redis 支持
+# redis>=5.0.0
+
+# 开发和测试
+requests>=2.31.0
+python-dotenv>=1.0.0

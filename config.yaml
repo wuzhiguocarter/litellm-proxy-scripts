@@ -1,0 +1,47 @@
+model_list:
+  - model_name: claude-sonnet-4-5-20250929
+    litellm_params:
+      model: anthropic/claude-sonnet-4-5-20250929
+      api_key: os.environ/ANTHROPIC_API_KEY
+      api_base: os.environ/ANTHROPIC_API_BASE
+
+  - model_name: claude-opus-4-5-20251101
+    litellm_params:
+      model: anthropic/claude-opus-4-5-20251101
+      api_key: os.environ/ANTHROPIC_API_KEY
+      api_base: os.environ/ANTHROPIC_API_BASE
+  - model_name: claude-haiku-4-5-20251001
+    litellm_params:
+      model: anthropic/claude-haiku-4-5-20251001
+      api_key: os.environ/ANTHROPIC_API_KEY
+      api_base: os.environ/ANTHROPIC_API_BASE
+
+litellm_settings:
+  drop_params: true
+  set_as_provider_only: true  # 保持提供商的原生协议
+  callbacks: ["langfuse_otel"]
+  fallback: []
+  set_verbose: false
+  max_budget: null
+  budget_reset_time: null
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: null
+  internal_logging: false
+
+  # 代理设置（可选）
+  # api_base: "http://your-proxy-url"
+
+  # 负载均衡和重试
+  num_retries: 3
+  timeout: 120
+
+  # 安全性
+  use_single_key_rotation: false
+  disable_cooldowns: false
+
+  # 路由策略
+  routing_strategy: "usage-based-routing"
+
+  # 性能优化
+  json_logs: false
+  enable_actual_usage_calculation: true
